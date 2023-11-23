@@ -10,6 +10,7 @@
 
 ### before blog
 * **stuff:** editor with copy and paste, prefabs, a code flow for levels that i like
+* **thoughts:** really digging casey's zero is initialization
 
 #### i'm pretty happy with how levels can be prototyped and mix/match code/WAD
 <img width="512" alt="image" src="https://github.com/james-bern/website/assets/5091875/ff1f49e6-fcc5-4437-b8c8-6fa12e896202">
