@@ -7,11 +7,11 @@
 ### Teaching
 * [CS136: Data Structures & Advanced Programming](https://github.com/james-bern/CS136/wiki)
 * [CS345: Robotics and Digital Fabrication](https://github.com/james-bern/CS345/wiki)
-<!--[CSCI 371: Computer Graphics](https://james-bern.github.io/csci-371.html)-->
+* (OLD) [CSCI 371: Computer Graphics](https://james-bern.github.io/csci-371.html)
 
 ### Codebases
 * [cow.cpp](https://github.com/james-bern/CS3XX/wiki)
-* [Cow.Java](https://github.com/james-bern/CS3XX/wiki)
+* [Cow.java](https://github.com/james-bern/CS136/wiki/Documentation)
 
 ### Research
 <!--* [spherical dragon devlog](https://github.com/james-bern/website/wiki/CatGame)-->
