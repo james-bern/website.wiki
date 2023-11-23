@@ -1,3 +1,5 @@
+![](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 ### thu nov 23 2023
 * **lines:** 886
 * **stuff:** jump, auto-fire
