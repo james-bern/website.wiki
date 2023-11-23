@@ -16,6 +16,6 @@
 ### Research
 <!--* [spherical dragon devlog](https://github.com/james-bern/website/wiki/CatGame)-->
 
-### Other
+### Blog
 * [cat game devlog](https://github.com/james-bern/website/wiki/CatGame)
 
