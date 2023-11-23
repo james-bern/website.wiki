@@ -9,13 +9,12 @@
 * [CS345: Robotics and Digital Fabrication](https://github.com/james-bern/CS345/wiki)
 * (OLD) [CSCI 371: Computer Graphics](https://james-bern.github.io/csci-371.html)
 
-### Codebases
-* [cow.cpp](https://github.com/james-bern/CS3XX/wiki)
-* [Cow.java](https://github.com/james-bern/CS136/wiki/Documentation)
-
 ### Research
 <!--* [spherical dragon devlog](https://github.com/james-bern/website/wiki/CatGame)-->
 
-### Blog
+### Blogs
 * [cat game devlog](https://github.com/james-bern/website/wiki/Miao)
 
+### Codebases
+* [cow.cpp](https://github.com/james-bern/CS3XX/wiki)
+* [Cow.java](https://github.com/james-bern/CS136/wiki/Documentation)
