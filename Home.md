@@ -1,0 +1,15 @@
+James Bern
+* Assistant Professor
+* [Department of Computer Science](http://www.cs.williams.edu/)
+* [Williams College](http://www.williams.edu/)
+* [jmb15@williams.edu](mailto:j%6Db%315@will%69ams.edu)
+
+Teaching
+* [CS136: Data Structures & Advanced Programming](https://github.com/james-bern/CS136/wiki)
+* [CS345: Robotics and Digital Fabrication](https://github.com/james-bern/CS345/wiki)
+<!--[CSCI 371: Computer Graphics](https://james-bern.github.io/csci-371.html)-->
+
+Research
+
+Other
+* [cat game devlog]
