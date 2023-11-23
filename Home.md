@@ -17,5 +17,5 @@
 <!--* [spherical dragon devlog](https://github.com/james-bern/website/wiki/CatGame)-->
 
 ### Blog
-* [cat game devlog](https://github.com/james-bern/website/wiki/CatGame)
+* [cat game devlog](https://github.com/james-bern/website/wiki/Miao)
 
