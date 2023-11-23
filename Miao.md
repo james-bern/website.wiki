@@ -3,10 +3,10 @@
 
 ### thu nov 23 2023
 * **lines:** 886
-* **stuff:** jump, auto-fire, pick up cat
-* **ideas:** red and blue platforms coming up from bottom, recording gifs for blog (needs to be SO EASY)
+* **newstuff:** jump, auto-fire, pick up cat
 * **nextblog:** hands are able to kill you
 * **thoughts:** i don't think the notion of things having a fill color and an outline color is necessary; instead `is_killer`, `is_platform` sounds good (no aesthetics for now)--platform could be fill at lower alpha, killer could be outline at full alpha; to pull off the (red) killer hands, we may want to go with child objects; this will complicate the entity system, but it seems perhaps unavoidable given where we want to go
+* **forlater:** i feel like the timings of everything are going to be the actual hard part of the editor/dev (how do we get everything synced up all perfect?--code hot loading may actually make sense 🙈); red and blue platforms coming up from bottom, recording gifs for blog (needs to be SO EASY)
 
 #### shiva level
 <img width="256" alt="image" src="https://github.com/james-bern/website/assets/5091875/bffcea81-3cd1-471e-9153-1c94d32f9dda">
