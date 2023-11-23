@@ -14,6 +14,8 @@
 
 ### Blogs
 * [cat game devlog](https://github.com/james-bern/website/wiki/Miao)
+* [corn book devlog](https://github.com/james-bern/website/wiki/Hoodie)
+
 
 ### Codebases
 * [cow.cpp](https://github.com/james-bern/CS3XX/wiki)
