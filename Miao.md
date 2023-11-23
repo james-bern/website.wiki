@@ -3,7 +3,7 @@
 
 ### thu nov 23 2023
 * **lines:** 886
-* **stuff:** jump, auto-fire
+* **stuff:** jump, auto-fire, pick up cat
 * **ideas:** red and blue platforms coming up from bottom, recording gifs for blog (needs to be SO EASY)
 * **todonext:** hands should be able to kill you
 * **thoughts:** i don't think the notion of things having a fill color and an outline color is necessary; instead `is_killer`, `is_platform` sounds good (no aesthetics for now)--platform could be fill at lower alpha, killer could be outline at full alpha; to pull off the (red) killer hands, we may want to go with child objects; this will complicate the entity system, but it seems perhaps unavoidable given where we want to go
