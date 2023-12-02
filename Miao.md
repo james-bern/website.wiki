@@ -4,7 +4,7 @@
 * **lines:** 981
 * **newstuff:** functional shiva level; bare-bones notion of parent
 * **nextblog:** yoshi jump level
-* **thoughts:** notion of beat seems really exciting (makes levels easier for me to make and easier for player to grok); notion of game being like juggling is really exciting (flashing/qualifying a pattern);
+* **thoughts:** notion of beat seems really exciting (makes levels easier for me to make and easier for player to grok); notion of game being like juggling is really exciting (flashing/qualifying a pattern); the editor may end up centered around the idea of beat--with a step sequencer and beat snaps (distance from foo to bar is velocity * BEAT(n) so that, for example, the fireballs in the SHIVA level hit the ground at exactly the beat time)
 
 ```c++
                     } LEVEL { // SHIVA
