@@ -20,3 +20,7 @@
 ### Codebases
 * [cow.cpp](https://github.com/james-bern/CS3XX/wiki)
 * [Cow.java](https://github.com/james-bern/CS136/wiki/Documentation)
+
+
+### Links
+[John Burkardt (numerical C/C++ code)](https://people.sc.fsu.edu/~jburkardt/)
