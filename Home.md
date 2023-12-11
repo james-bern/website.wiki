@@ -1,4 +1,4 @@
-### James Bern
+### Jim Bern
 * Assistant Professor
 * [Department of Computer Science](http://www.cs.williams.edu/)
 * [Williams College](http://www.williams.edu/)
