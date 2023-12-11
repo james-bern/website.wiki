@@ -26,4 +26,4 @@
 
 
 ### Links
-[John Burkardt (numerical C/C++ code)](https://people.sc.fsu.edu/~jburkardt/)
+* [John Burkardt (numerical C/C++ code)](https://people.sc.fsu.edu/~jburkardt/)
