@@ -1,9 +1,11 @@
-### Jim Bern
-![image](https://github.com/james-bern/website/assets/5091875/0a63e460-6142-498d-9862-f61777e0741a)
+<img src="https://github.com/james-bern/website/assets/5091875/0a63e460-6142-498d-9862-f61777e0741a" width="128">
+
+### Jim Bern 
 * Assistant Professor
 * [Department of Computer Science](http://www.cs.williams.edu/)
 * [Williams College](http://www.williams.edu/)
 * [jmb15@williams.edu](mailto:j%6Db%315@will%69ams.edu)
+
 
 ### Teaching
 * [CS136: Data Structures & Advanced Programming](https://github.com/james-bern/CS136/wiki)
