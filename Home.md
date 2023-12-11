@@ -1,4 +1,5 @@
 ### Jim Bern
+![image](https://github.com/james-bern/website/assets/5091875/0a63e460-6142-498d-9862-f61777e0741a)
 * Assistant Professor
 * [Department of Computer Science](http://www.cs.williams.edu/)
 * [Williams College](http://www.williams.edu/)
