@@ -1,12 +1,7 @@
 🌽
 
-
-### thu nov 23 2023
-* **words:** 886
-* **newstuff:** 
-* **nextblog:** 
-* **thoughts:** 
-* **forlater:** 
+### fri dec 15 2023
+* **words:*
 
 ### before blog
 * **words:** 45525
