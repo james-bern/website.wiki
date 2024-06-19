@@ -2,8 +2,13 @@
 
 # array lists
 
+An **array list** is an array that can grow and shrink.
+
 ```c
-class ArrayList {
+struct ArrayListOfDoubles {
+    double *array;
+    int length;
+    int 
 }
 ```
 
