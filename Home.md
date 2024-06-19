@@ -6,7 +6,7 @@
 * [Williams College](http://www.williams.edu/)
 * [jmb15@williams.edu](mailto:j%6Db%315@will%69ams.edu)
 
-### Teaching
+### Interactive Textbooks
 * [Prototyping Graphics Apps in C/C++ (CSCI 371; Williams College)](https://github.com/james-bern/website/wiki/prototyping-graphics-apps-in-C)
 * [A Compression-Oriented Introduction to Data Structures (CSCI 136; Williams College)](https://github.com/james-bern/website/wiki/Compression%E2%80%90Oriented-Introduction-to-Data-Structures)
 
