@@ -11,6 +11,7 @@
 * [A Compression-Oriented Introduction to Data Structures (CSCI 136; Williams College)](https://github.com/james-bern/website/wiki/Compression%E2%80%90Oriented-Introduction-to-Data-Structures)
 
 ### Links
+* [Ray-Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 * [compression oriented programming - Casey Muratori](https://caseymuratori.com/blog_0015)
 * [cache levels analogy - ryg](https://fgiesen.wordpress.com/2016/08/07/why-do-cpus-have-multiple-cache-levels/)
 * [John Burkardt](https://people.sc.fsu.edu/~jburkardt/)
