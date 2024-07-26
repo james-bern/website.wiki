@@ -6,9 +6,6 @@
 * [Williams College](http://www.williams.edu/)
 * [jmb15@williams.edu](mailto:j%6Db%315@will%69ams.edu)
 
-### Interactive Textbooks
-* [Data Structures (Java version)](https://github.com/james-bern/website/wiki/Data-Structures)
-
 ### Links
 * [Ray-Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 * [compression oriented programming - Casey Muratori](https://caseymuratori.com/blog_0015)
